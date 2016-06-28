@@ -1,3 +1,9 @@
+・bashrcの設定
+　※tmuxに関わらず行う。
+```
+vi .bashrc
+export TERM=xterm-256color
+```
 ・libevent
 ```
 wget https://github.com/libevent/libevent/releases/download/release-2.0.22-stable/libevent-2.0.22-stable.tar.gz
