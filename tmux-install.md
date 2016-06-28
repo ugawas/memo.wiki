@@ -3,6 +3,8 @@
 ```
 vi .bashrc
 export TERM=xterm-256color
+上は微妙。puttyであれば下をterminaltypeに設定
+xterm-256color
 ```
 ・libevent
 ```
