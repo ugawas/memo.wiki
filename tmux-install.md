@@ -1,10 +1,19 @@
-・bashrcの設定
-　※tmuxに関わらず行う。
+・色周りは良く分からん・・
+・ディレクトリカラーは接続先が管理？している気がする
 ```
-vi .bashrc
-export TERM=xterm-256color
-上は微妙。puttyであれば下をterminaltypeに設定
-xterm-256color
+背景その他
+https://github.com/altercation/solarized/tree/master/tmux
+ディレクトリ周りの色
+https://github.com/seebi/dircolors-solarized
+```
+
+・home直下にcloneしてきて、bashrcに以下を登録。
+```
+eval "$(dircolors -b ~/dircolors-solarized/dircolors.ansi-dark)"
+```
+・coreutilsがないとダメ
+```
+alias ls='/opt/local/bin/gls --color=auto'
 ```
 ・各サーバーへ、可能であれば以下のライブラリをインストール
 ```
