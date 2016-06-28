@@ -1,4 +1,5 @@
 [[neovimインストール|neovim-install]]  
+[[tmuxインストール|tmux-install]]  
 [[vagrant|vagrant]]  
 [[gitソースインストール|git-install]]  
 [[githubの横幅を広げたい|github-width]]  
