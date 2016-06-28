@@ -1,4 +1,4 @@
 memo
 ---
-[[vagrant|vagrant]]
+[[vagrant|vagrant]]  
 [[gitソースインストール|git-install]]
