@@ -16,6 +16,9 @@ echo "/usr/local/lib" > /etc/ld.so.conf.d/libevent.conf
 ldconfig
 ```
 ```
+ln -s /usr/local/lib/libevent-2.0.so.5 /usr/lib64/libevent-2.0.so.5
+```
+```
 git clone https://github.com/tmux/tmux.git
 cd tmux
 sh autogen.sh
