@@ -6,6 +6,11 @@ export TERM=xterm-256color
 上は微妙。puttyであれば下をterminaltypeに設定
 xterm-256color
 ```
+・各サーバーへ、可能であれば以下のライブラリをインストール
+```
+yum install ncurses-term
+```
+
 ・libevent
 ```
 wget https://github.com/libevent/libevent/releases/download/release-2.0.22-stable/libevent-2.0.22-stable.tar.gz
