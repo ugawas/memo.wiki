@@ -1,0 +1,25 @@
+・libevent
+```
+wget https://github.com/libevent/libevent/releases/download/release-2.0.22-stable/libevent-2.0.22-stable.tar.gz
+tar zxvf libevent-2.0.22-stable.tar.gz
+cd libevent-2.0.22-stable
+./configure
+make
+make install
+```
+・tmux
+```
+yum install ncurses-devel 
+```
+```
+echo "/usr/local/lib" > /etc/ld.so.conf.d/libevent.conf
+ldconfig
+```
+```
+git clone https://github.com/tmux/tmux.git
+cd tmux
+sh autogen.sh
+./configure
+make
+make install
+```
