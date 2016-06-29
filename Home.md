@@ -2,6 +2,8 @@
 [[tmuxインストール|tmux-install]]  
 [[vagrant|vagrant]]  
 [[gitソースインストール|git-install]]  
-[[githubの横幅を広げたい|github-width]]  
 [[nodeインストール|node-install]]  
 [[mongodインストール|mongod-install]]
+
+[[githubの横幅を広げたい|github-width]]  
+[[ntpdがタイムアウトになる|ntpd-timeout]]  
