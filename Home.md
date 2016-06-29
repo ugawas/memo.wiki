@@ -7,3 +7,5 @@
 
 [[githubの横幅を広げたい|github-width]]  
 [[ntpdがタイムアウトになる|ntpd-timeout]]  
+
+[[knifeコマンド覚書|knife-command]]  
