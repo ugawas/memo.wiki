@@ -12,3 +12,5 @@
 
 
 [[vim コマンド覚書|vim-command]]  
+
+[[sql_modeの挙動について|sql-mode]]  
