@@ -9,3 +9,6 @@
 [[ntpdがタイムアウトになる|ntpd-timeout]]  
 
 [[knifeコマンド覚書|knife-command]]  
+
+
+[[vim コマンド覚書|vim-command]]  
