@@ -13,6 +13,10 @@
 [[knifeコマンド覚書|knife-command]]  
 [[vagrantのeth0が10.10.*のためknife execが通らない|knife-tips1]]  
 
+####vim エディタ
+---
 [[vim コマンド覚書|vim-command]]  
 
+#### mysql db関係
+---
 [[sql_modeの挙動について|sql-mode]]  
