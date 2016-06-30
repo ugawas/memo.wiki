@@ -37,4 +37,5 @@ bundle exec knife ssh "name:*" "hostname" -a knife_zero.host -x root -P vagrant
 bundle exec knife zero apply "name:cheflocal" -W -r @cookbooks/msalocal/recipes/default.rb  -a knife_zero.host
 とか
 bundle exec knife zero bootstarp 192.168.33.10 -W -r msalocal:default
+※レシピを直接指定できるからこれが妥当か・・？
 ```
