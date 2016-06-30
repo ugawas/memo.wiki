@@ -1,5 +1,10 @@
+
 [[tmuxインストール|tmux-install]]  
+
+##### vagrant
+---
 [[vagrant|vagrant]]  
+
 
 [[nodeインストール|node-install]]  
 [[mongodインストール|mongod-install]]
