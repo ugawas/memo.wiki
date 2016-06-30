@@ -8,8 +8,10 @@
 [[githubの横幅を広げたい|github-width]]  
 [[ntpdがタイムアウトになる|ntpd-timeout]]  
 
+####chef knifeなど
+---
 [[knifeコマンド覚書|knife-command]]  
-
+[[vagrantのeth0が10.10.*のためknife execが通らない|knife-tips1]]  
 
 [[vim コマンド覚書|vim-command]]  
 
