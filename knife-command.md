@@ -24,8 +24,9 @@ bundle knife cookbook create test -o cookbooks
 
 ##### 対象へのsshコマンド実行
 ---
+```
 bundle knife ssh "host:*" hostname -a knife-zero.host
 
 複数の場合(パス入力があるとオプションでパスワードを入力しないと上手くいかない)
 bundle exec knife ssh "name:*" "hostname" -a knife_zero.host -x root -P vagrant
----
+```
