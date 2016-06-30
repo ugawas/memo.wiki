@@ -38,4 +38,5 @@ bundle exec knife zero apply "name:cheflocal" -W -r @cookbooks/msalocal/recipes/
 とか
 bundle exec knife zero bootstarp 192.168.33.10 -W -r msalocal:default
 ※レシピを直接指定できるからこれが妥当か・・？
+bundle exec knife zero bootstrap 192.168.33.10  -W -r msalocal --overwrite
 ```
