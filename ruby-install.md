@@ -1,3 +1,5 @@
+#### ruby install
+---
 ```
 yum -y groupinstall "Development Tools"
 yum -y install git openssl-devel readline-devel zlib-devel
@@ -19,6 +21,11 @@ ruby_install(){
 ```
 ```
 ruby_install 2.2.5
+```
+
+#### rails install
+```
+ bundle install --path vendor/bundle
 ```
 
 #### 参考サイト様
