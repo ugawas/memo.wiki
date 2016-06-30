@@ -24,8 +24,22 @@ ruby_install 2.2.5
 ```
 
 #### rails install
+
 ```
- bundle install --path vendor/bundle
+
+```
+```
+vi Gemfile
+```
+```
+source "https://rubygems.org"
+
+gem 'chef'
+gem 'knife-solo'
+
+```
+```
+bundle install --path vendor/bundle
 ```
 
 #### 参考サイト様
