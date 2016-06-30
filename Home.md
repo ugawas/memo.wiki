@@ -23,3 +23,7 @@
 #### mysql db関係
 ---
 [[sql_modeの挙動について|sql-mode]]  
+
+#### ruby rails
+---
+[[rbrnv ruby railsインストール|ruby-install]]  
