@@ -1,2 +1,27 @@
+bundleからインストールしたディレクトリ内で実行する事を想定。
+
 ココがすごく参考になる！
+```
 http://knife-zero.github.io/20_getting_started-ja/
+```
+
+##### 対象へのchef導入
+---
+```
+bundle knife-zero exec bootstrap 192.168.33.10
+```
+
+#### 雛形作成
+---
+```
+bundle exec knife solo init .
+```
+##### cookbook作成
+---
+```
+bundle knife cookbook create test -o cookbooks
+```
+
+##### 対象へのsshコマンド実行
+---
+bundle knife ssh "host:*" hostname
