@@ -30,3 +30,11 @@ bundle knife ssh "host:*" hostname -a knife-zero.host
 複数の場合(パス入力があるとオプションでパスワードを入力しないと上手くいかない)
 bundle exec knife ssh "name:*" "hostname" -a knife_zero.host -x root -P vagrant
 ```
+##### 対象へのプロビジョニング
+---
+-Wはdry run
+```
+bundle exec knife zero apply "name:cheflocal" -W -r @cookbooks/msalocal/recipes/default.rb  -a knife_zero.host
+とか
+bundle exec knife zero bootstarp 192.168.33.10 -W -r msalocal:default
+```
