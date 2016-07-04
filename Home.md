@@ -1,3 +1,4 @@
+[[基本的なコマンド|common-command]]  
 
 [[tmuxインストール|tmux-install]]  
 
