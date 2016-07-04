@@ -1,5 +1,6 @@
 [[基本的なコマンド|common-command]]  
 
+##### tmux
 [[tmuxインストール|tmux-install]]  
 
 ##### vagrant
