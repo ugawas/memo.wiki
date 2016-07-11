@@ -14,7 +14,7 @@
 
 
 [[ntpdがタイムアウトになる|ntpd-timeout]]  
-
+[[ネットワークの初期化|restart-network]]  
 ####git github
 ---
 [[gitソースインストール|git-install]]  
