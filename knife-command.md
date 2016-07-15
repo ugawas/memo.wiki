@@ -39,4 +39,8 @@ bundle exec knife zero apply "name:cheflocal" -W -r @cookbooks/msalocal/recipes/
 bundle exec knife zero bootstarp 192.168.33.10 -W -r msalocal:default
 ※レシピを直接指定できるからこれが妥当か・・？
 bundle exec knife zero bootstrap 192.168.33.10  -W -r msalocal --overwrite
+bundle exec knife zero bootstrap 192.168.33.11 -P vagrant -r msalocal --overwrite
+
+vagrantはeth0が10.0.0.25になっているため、ohaiからipがとって来れないが、knife_zeroを使用していれば以下のパラメーターで取得できる。
+bundle exec knife ssh "name:*" "ifconfig" -a knife_zero.host -P vagrant
 ```
