@@ -35,3 +35,7 @@
 #### ruby rails
 ---
 [[rbrnv ruby railsインストール|ruby-install]]  
+
+#### td-agent
+---
+[[td-agentインストール|td-agent-install]]  
