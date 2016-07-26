@@ -19,6 +19,7 @@
 ---
 [[gitソースインストール|git-install]]  
 [[githubの横幅を広げたい|github-width]]  
+[[gitcloneの鍵指定|git-sshkey]]  
 ####chef knifeなど
 ---
 [[knifeコマンド覚書|knife-command]]  
@@ -45,9 +46,5 @@
 [[autoexpectインストール|autoexpect-install]]  
 
 #### ssh-agent
----
-[[ssh-agentインストール|ssh-agent-install]]  
-
-#### git
 ---
 [[ssh-agentインストール|ssh-agent-install]]  
