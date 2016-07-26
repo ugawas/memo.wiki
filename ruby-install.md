@@ -5,6 +5,9 @@ yum -y groupinstall "Development Tools"
 yum -y install git openssl-devel readline-devel zlib-devel
 ```
 ```
+cd /root
+```
+```
 ruby_install(){
   RUBY_VER=$1
   git clone git://github.com/sstephenson/rbenv.git .rbenv
