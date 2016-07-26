@@ -23,6 +23,7 @@
 ####chef knifeなど
 ---
 [[knifeコマンド覚書|knife-command]]  
+[[chef-clientコマンド覚書|chef-client-command]]  
 [[vagrantのeth0が10.10.*のためknife execが通らない|knife-tips1]]  
 
 ####vim エディタ
