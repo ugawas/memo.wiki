@@ -47,3 +47,7 @@
 #### ssh-agent
 ---
 [[ssh-agentインストール|ssh-agent-install]]  
+
+#### git
+---
+[[ssh-agentインストール|ssh-agent-install]]  
