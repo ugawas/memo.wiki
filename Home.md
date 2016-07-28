@@ -49,3 +49,8 @@
 #### ssh-agent
 ---
 [[ssh-agentインストール|ssh-agent-install]]  
+
+
+#### tune2fs
+---
+[[予約ブロックを調整したい|tune2fs-reserv]]  
