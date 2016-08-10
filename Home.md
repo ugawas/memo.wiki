@@ -54,3 +54,8 @@
 #### tune2fs
 ---
 [[予約ブロックを調整したい|tune2fs-reserv]]  
+
+#### OS系
+---
+[[実メモリの何％を使用したらswapに移るかの設定|os-swappiness]]  
+
