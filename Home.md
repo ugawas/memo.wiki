@@ -59,3 +59,11 @@
 ---
 [[実メモリの何％を使用したらswapに移るかの設定|os-swappiness]]  
 
+
+#### openssh
+---
+設定するときはとりあえず見る。
+
+```
+http://www.nca.gr.jp/imgs/nca_ssh_server_config_v01.pdf
+```
