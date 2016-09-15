@@ -67,3 +67,7 @@
 ```
 http://www.nca.gr.jp/imgs/nca_ssh_server_config_v01.pdf
 ```
+
+#### openstack
+---
+[[openstack|openstack]]  
